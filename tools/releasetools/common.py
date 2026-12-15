@@ -3977,6 +3977,9 @@ class DynamicPartitionsDifference(object):
     if progress_dict is None:
       progress_dict = {}
 
+    self._have_super_empty = \
+      info_dict.get("build_super_empty_partition") == "true"
+
     self._remove_all_before_apply = False
     if source_info_dict is None:
       self._remove_all_before_apply = True
